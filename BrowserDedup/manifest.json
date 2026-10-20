@@ -1,0 +1,12 @@
+{
+  "manifest_version": 3,
+  "name": "중복 탭·북마크 정리",
+  "version": "1.0.0",
+  "description": "현재 창 또는 모든 창의 동일 URL 탭과 중복 북마크를 정리합니다.",
+  "permissions": ["tabs", "storage"],
+  "optional_permissions": ["bookmarks"],
+  "action": {
+    "default_title": "중복 정리",
+    "default_popup": "popup.html"
+  }
+}

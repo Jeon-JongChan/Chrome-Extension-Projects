@@ -1,0 +1,41 @@
+:root { color-scheme: light dark; font-family: system-ui, "Malgun Gothic", sans-serif; color: #162b2c; background: #f5f7f5; }
+* { box-sizing: border-box; }
+body { margin: 0; }
+.popup { width: 380px; }
+main { padding: 26px; }
+.bookmarks main { max-width: 1100px; margin: 40px auto; }
+.eyebrow { font-size: 12px; font-weight: 700; color: #386d60; letter-spacing: .06em; }
+h1 { margin: 12px 0; font-size: 25px; letter-spacing: -.04em; }
+p { line-height: 1.6; }
+.muted { color: #546665; }
+.small { font-size: 12px; }
+fieldset { border: 1px solid #c7d5cf; border-radius: 10px; margin: 20px 0; padding: 12px 14px; }
+legend { font-size: 12px; color: #546665; padding: 0 5px; }
+label { display: inline-flex; align-items: center; gap: 4px; padding: 5px 0; margin-right: 16px; cursor: pointer; }
+input { accent-color: #176a51; }
+.count { font-weight: 700; }
+.actions { display: flex; flex-wrap: wrap; gap: 8px; }
+button { font: inherit; font-size: 13px; font-weight: 600; color: white; background: #176a51; border: 1px solid transparent; border-radius: 8px; padding: 11px 14px; cursor: pointer; }
+button:hover { filter: brightness(.9); }
+button:disabled { opacity: .45; cursor: default; }
+button.secondary { background: transparent; color: #176a51; border-color: #aebfb7; }
+button.danger { background: #a03632; }
+:focus-visible { outline: 3px solid #668ef2; outline-offset: 3px; }
+a { color: #176a51; font-size: 14px; font-weight: 600; }
+hr { margin: 22px 0; border: 0; border-top: 1px solid #d2ddd6; }
+[role="status"] { overflow-wrap: anywhere; }
+.table-wrap { overflow-x: auto; }
+table { width: 100%; border-collapse: collapse; font-size: 13px; text-align: left; }
+caption { text-align: left; font-weight: 700; margin: 16px 0; }
+th, td { padding: 14px; border-bottom: 1px solid #d2ddd6; vertical-align: top; }
+th { background: #e7eeea; }
+td { white-space: pre-wrap; overflow-wrap: anywhere; }
+td:first-child { width: 55%; }
+@media (prefers-color-scheme: dark) {
+  :root { color: #e2ede7; background: #172422; }
+  .muted, legend { color: #acbeb6; }
+  .eyebrow, a, button.secondary { color: #94d3b7; }
+  th { background: #243830; }
+  th, td, hr, fieldset { border-color: #405b4c; }
+}
+@media (max-width: 600px) { .bookmarks main { margin: 0; padding: 20px; } }

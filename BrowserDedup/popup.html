@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>중복 탭 정리</title>
+  <link rel="stylesheet" href="styles.css">
+  <script src="core.js" defer></script>
+  <script src="popup.js" defer></script>
+</head>
+<body class="popup">
+  <main>
+    <span class="eyebrow">브라우저 정리</span>
+    <h1>같은 페이지는 하나만.</h1>
+    <p class="muted">동일한 URL의 중복 탭을 정리하세요.</p>
+    <fieldset>
+      <legend>정리 범위</legend>
+      <label><input type="radio" name="scope" value="current" checked> 현재 창</label>
+      <label><input type="radio" name="scope" value="all"> 모든 창</label>
+    </fieldset>
+    <p id="summary" class="count" aria-live="polite">탭을 확인하고 있습니다.</p>
+    <p class="muted small">현재 창의 활성 탭 → 고정 탭 → 다른 활성 탭 순으로 하나를 남깁니다. URL의 쿼리와 #도 비교합니다.</p>
+    <p id="all-warning" class="small" hidden>다른 창의 마지막 탭까지 닫히면 해당 창도 닫힐 수 있습니다.</p>
+    <div class="actions">
+      <button id="clean" disabled>중복 탭 닫기</button>
+      <button id="refresh" class="secondary">다시 확인</button>
+    </div>
+    <p id="status" class="small" role="status" aria-live="polite"></p>
+    <hr>
+    <a href="bookmarks.html" target="_blank" rel="noopener">중복 북마크 정리 <span aria-hidden="true">↗</span></a>
+    <p class="muted small">삭제 목록 확인 · 삭제 전 백업 · 마지막 삭제 복원</p>
+  </main>
+</body>
+</html>
